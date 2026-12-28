@@ -1,0 +1,9 @@
+/data/player_profile.json*
+/data/_backup_update/
+/decks/
+*.log
+*.tmp
+.env
+.env.*
+Thumbs.db
+Desktop.ini
