@@ -1512,7 +1512,7 @@ function renderSettings(root, ctx) {
     btn.disabled = true;
     btn.textContent = "CHECKING...";
     box.classList.remove("hidden");
-    box.innerHTML = `<span>Contacting Project Ignis card database...</span>`;
+    box.innerHTML = `<span>Loading…</span>`;
     try {
       const resp = await fetch("/api/update/check", {
         method: "POST",
