@@ -15,9 +15,7 @@ Powered by **OCGCore WASM**, a **Three.js 3D duel arena**, WebGL1 3D foil card r
 
 No separate Python or Node.js installation required.
 
-1. Download [**`Ultimate-Master-Final-v1.0.3.zip`**](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3.zip) *(~1.99 GiB full offline archive with **9,945 cached card images**)*
-   - [SHA-256 checksum](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3.zip.sha256)
-   - [Release notes (`v1.0.3`)](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3)
+1. Open [**Windows release v1.0.3**](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3) and download the Windows ZIP linked at the top of the page. Use its matching SHA-256 file to verify the download. The full offline build includes 9,945 cached card images.
 2. **Extract the entire `.zip` archive** into a new folder (do not run from inside the `.zip` viewer).
 3. Double-click **`Ultimate Masters Fanmade.exe`** to launch.
 
@@ -69,6 +67,12 @@ Copy any **YDKE** code (`ydke://...`) from YGOPRODeck (or prepare a `.ydk` file)
 
 ---
 
+## Source package
+
+[Download the v1.0.3 source ZIP](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-source.zip) · [SHA-256](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-source.zip.sha256) · [Development branch](https://github.com/Leohuynh9625/yugioh-wct2006-dx/tree/final-overhaul)
+
+Start with `BUILD.md` in the source ZIP. It contains the Windows client code, release data including 13,902 Lua scripts, and the recursive engine sources. Copy `public/assets` and `cache` from the Windows package as described in the guide. Use a fresh directory to keep your player profile separate.
+
 ## Feedback & Bug Reports
 
 Found a bug, card interaction issue, or have suggestions for AI difficulty, duel pacing, or UI?
@@ -96,5 +100,5 @@ See [`CREDITS_AND_NOTICES.md`](CREDITS_AND_NOTICES.md) for full attribution deta
 
 [`LICENSE`](LICENSE) contains the GNU Affero General Public License v3.0 for Project Ignis CardScripts and the EDOPro engine. See the [third-party notices](CREDITS_AND_NOTICES.md) for component-specific terms. This notice grants no rights to third-party artwork, music or trademarks.
 
-- **Source repository (currently private, access required):** https://github.com/Leohuynh9625/yugioh-wct2006-dx/tree/final-overhaul
+- **Development branch:** https://github.com/Leohuynh9625/yugioh-wct2006-dx/tree/final-overhaul
 - **Windows offline build (`v1.0.3`):** https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3
