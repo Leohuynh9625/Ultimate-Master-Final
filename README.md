@@ -15,7 +15,9 @@ Powered by **OCGCore WASM**, a **Three.js 3D duel arena**, WebGL1 3D foil card r
 
 No separate Python or Node.js installation required.
 
-1. Open [**Windows release v1.0.3**](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3) and download the Windows ZIP linked at the top of the page. Use its matching SHA-256 file to verify the download. The full offline build includes 9,945 cached card images.
+[**Download for Windows**](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-notices.zip) · [Windows SHA-256](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-notices.zip.sha256) · [**Matching source code**](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-source.zip) · [Release notes](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3)
+
+1. Download the Windows ZIP above and verify it with the matching SHA-256 file. This edition includes 9,945 cached card images, `LICENSE`, `CREDITS_AND_NOTICES.md` and `SOURCE.txt`.
 2. **Extract the entire `.zip` archive** into a new folder (do not run from inside the `.zip` viewer).
 3. Double-click **`Ultimate Masters Fanmade.exe`** to launch.
 
@@ -98,7 +100,12 @@ See [`CREDITS_AND_NOTICES.md`](CREDITS_AND_NOTICES.md) for full attribution deta
 
 ## License & Source Code
 
-[`LICENSE`](LICENSE) contains the GNU Affero General Public License v3.0 for Project Ignis CardScripts and the EDOPro engine. See the [third-party notices](CREDITS_AND_NOTICES.md) for component-specific terms. This notice grants no rights to third-party artwork, music or trademarks.
+The combined **Ultimate Masters Fanmade v1.0.3 software**, including the Windows client and its integration with OCGCore and Project Ignis CardScripts, is distributed under the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0). You may use, modify and redistribute the covered software under those terms. It comes without warranty to the extent permitted by law.
 
-- **Development branch:** https://github.com/Leohuynh9625/yugioh-wct2006-dx/tree/final-overhaul
-- **Windows offline build (`v1.0.3`):** https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/tag/v1.0.3
+[Download the corresponding source for v1.0.3](https://github.com/Leohuynh9625/Ultimate-Master-Final/releases/download/v1.0.3/Ultimate-Master-Final-v1.0.3-source.zip) free of charge. Use this release package for the matching client, card scripts, engine and build instructions. GitHub’s automatic source archives contain a snapshot of this distribution repository and may differ from the release source.
+
+### Modifications and third-party rights
+
+This fan project integrates the upstream duel engine into a custom desktop client. The source package documents local changes to the `ocgcore-wasm` wrapper in `changes/index.patch`. The modified `index.js` appears in the project history from 2026-12-27. See [credits and notices](CREDITS_AND_NOTICES.md) for upstream revisions, copyright notices and component licenses.
+
+Individual components retain their original licenses, including any permission to use later license versions. The software license grants no rights to third-party artwork, music, trademarks or other independently licensed assets.
